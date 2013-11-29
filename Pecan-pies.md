@@ -12,3 +12,5 @@ Total ingredients:
 * 1 1/3 cup dark corn syrup
 * 10.5 eggs
 * 21 TBSP butter (~300g which is 1 EURO stick + 1/5 EURO stick)
+
+![](http://skitch.sudara.at/Finder-20131129-235109.jpg)
