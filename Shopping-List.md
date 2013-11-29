@@ -31,3 +31,4 @@
 
 ### Other
 2-3 bottles of Apple cider
+Coffee (we go through 1/4-1/2 kilo of espresso)
