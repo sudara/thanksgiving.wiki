@@ -1,4 +1,4 @@
-### 1. Make broth in the [Prep Night Before]
+### 1. Make broth in the [[Prep Night Before]]
 
 ### 2. In a big-ish pot, make a roux (5 TBSP butter, 5 TBSP Flour)
 
