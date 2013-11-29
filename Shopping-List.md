@@ -14,6 +14,7 @@
 * 1.5 kilo carrots (1.5k is too much)
 * 2 dozen eggs (4 for pie crusts, 11 for pies, 6 for stuffing)
 * 3 liters of milk 
+* 3 things of cream (cups?)
 * 7 packages of butter (2-3 for pies, 2-3 for potatoes + sweet potatoes)
 * 1 kilo griffig flour, 1 kilo universal
 * 1 kilo semmelwürfel OR 600g + fresh bread
