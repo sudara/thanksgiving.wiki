@@ -2,16 +2,16 @@ This is a recipe for three 11" (28cm) Pecan Pies as described [here](http://www.
 
 ## 2x 9 inch pies
 
-3 cups chopped pecans plus
-3-4 cups pecan halves
-1/2 cup (1 stick) unsalted butter
-1/2 vanilla bean, split lengthwise
-2 cup sugar
-1 cup dark corn syrup
-1 cup light corn syrup
-1/2 teaspoon kosher salt
-6 large eggs
-8 ounces semisweet or bittersweet chocolate, chopped
+* 3 cups chopped pecans plus
+* 3-4 cups pecan halves
+* 1/2 cup (1 stick) unsalted butter
+* 1/2 vanilla bean, split lengthwise
+* 2 cup sugar
+* 1 cup dark corn syrup
+* 1 cup light corn syrup
+* 1/2 teaspoon kosher salt
+* 6 large eggs
+* 8 ounces semisweet or bittersweet chocolate, chopped
 
 
 ## 3x 11 inch pies
