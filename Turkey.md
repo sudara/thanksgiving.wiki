@@ -19,6 +19,7 @@ Next day, take it out of the fridge hour ahead of time. Rinse *several times.* Y
 
 Regardless of wet brine/dry brine, I find it essential to season the bird appropriately. In the case of dry brine, I recommend not using too much salt in the butter herb mix.
 
+* Salt (lots if it was a wet brine, otherwise only a little if it was dry brine)
 * 1 (american) stick of butter, mostly melted (about 110g for the euroheads)
 * Tablespoon of olive oil
 * LOTS of fresh thyme
