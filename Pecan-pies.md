@@ -1,4 +1,4 @@
-Recipe is here [here](http://www.epicurious.com/recipes/food/views/Pecan-and-Chocolate-Tart-with-Bourbon-Whipped-Creme-Fraiche-51123160).
+Recipe is [here](http://www.epicurious.com/recipes/food/views/Pecan-and-Chocolate-Tart-with-Bourbon-Whipped-Creme-Fraiche-51123160).
 
 ## 2x 9 inch pies
 
