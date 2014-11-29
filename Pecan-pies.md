@@ -1,4 +1,4 @@
-This is a recipe for three 11" (28cm) Pecan Pies as described [here](http://www.epicurious.com/recipes/food/views/Pecan-and-Chocolate-Tart-with-Bourbon-Whipped-Creme-Fraiche-51123160).
+Recipe is here [here](http://www.epicurious.com/recipes/food/views/Pecan-and-Chocolate-Tart-with-Bourbon-Whipped-Creme-Fraiche-51123160).
 
 ## 2x 9 inch pies
 
@@ -13,6 +13,7 @@ This is a recipe for three 11" (28cm) Pecan Pies as described [here](http://www.
 * 6 large eggs
 * 8 ounces semisweet or bittersweet chocolate, chopped
 
+These came out a bit gooey in the middle, probably because of increased depth. Have to look into cooking times for 9 inchers.
 
 ## 3x 11 inch pies
 3.5x the epicurious recipe I find the recipe to be a bit thin.
