@@ -57,11 +57,12 @@ I start the oven at 400F/200C because once you put the bird in, the oven spends 
 
 Traditionally, roasting times are like:
 
-13 min per pound at 325F (you see some places saying 15 min, but that's overkill)
-29 min per kilo at 160C 
+13 min per pound at 325F (you see some places saying 15 min, but that's overkill)  
+29 min per kilo at 160C   
+
 So, 18 pounds =~ 4 hours.
 
-But basically, if you start the oven at a higher temp at turn down at 30-45 min in, you might cut some good time out.
+But basically, if you start the oven at a higher temp and then turn it down after 30-45 min in, you might cut some good time out.
 
 WARNING: Check the bird after about an hour if you do the warmer oven start. You might find that the skin has browned pretty deeply already. In that case, don't panic. Just make an aluminum foil tent over the bird.
 
