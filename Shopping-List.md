@@ -1,6 +1,6 @@
 ### Merkur / Organic Store
 
-* 12-18 Sweet potatoes (18 was too much for 16 peeps)
+* [ ] 12-18 Sweet potatoes (18 was too much for 16 peeps)
 * 1 package wild rice (trust me, 2 is too much, nobody eats this)
 * 7 200g bags of Pecan nuts for the [[Pecan Pies]]
 
