@@ -1,3 +1,5 @@
+## For 16-18 people:
+
 ### Merkur / Organic Store
 
 * 12-18 Sweet potatoes (18 was too much for 16 peeps)
@@ -32,3 +34,4 @@
 ### Other
 * 2-3 bottles of Apple cider
 * Coffee (we go through 1/4-1/2 kilo of espresso)
+
