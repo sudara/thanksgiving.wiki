@@ -18,7 +18,7 @@ These came out a bit gooey in the middle, probably because of increased depth. H
 ## 3x 11 inch pies
 3.5x the epicurious recipe I find the recipe to be a bit thin.
 
-You will need 5 bags of 200g pecans *at minimum* (1 kilo in total). To make the concentric circles on the pie, you'll need 1 bag. 
+You will need 5 bags of 200g pecans *at minimum* (1 kilo in total). To make the concentric circles on 3 pies, you'll need 1 bag. 
 
 * 5.25 cups chopped pecans
 * 6 cups whole pecans (3 bags of 200g)
