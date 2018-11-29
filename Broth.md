@@ -1,4 +1,6 @@
-## Veggie
+Broth is like thanksgiving glue. You'll want to make it the night before and keep it around to use liberally. It will be used when making stuffing, as well as when making gravy.
+
+## Veggie broth
 
 Saute 4-5 medium onions cut in half in a dab of butter until brown
 Add 3 stalks of celery
