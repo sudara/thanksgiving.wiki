@@ -1,5 +1,9 @@
 Broth is like thanksgiving glue. You'll want to make it the night before and keep it around to use liberally. It will be used when making stuffing, as well as when making gravy.
 
+## Tips
+
+* Don't add much salt, if at all. You'll regret it if your pan drippings are already salty.
+
 ## Veggie broth
 
 Saute 4-5 medium onions cut in half in a dab of butter until brown
