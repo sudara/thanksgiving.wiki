@@ -2,6 +2,7 @@ Broth is like thanksgiving glue. You'll want to make it the night before and kee
 
 ## Tips
 
+* Best made the night before, just simmer it for a couple hours, drain solids and leave on the stove for tomorrow.
 * Don't add much salt, if at all. You'll regret it if your pan drippings are already salty.
 
 ## Veggie broth
