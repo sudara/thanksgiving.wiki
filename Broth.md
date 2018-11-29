@@ -1,0 +1,18 @@
+## Veggie
+
+Saute 4-5 medium onions cut in half in a dab of butter until brown
+Add 3 stalks of celery
+Add a couple mushrooms
+Add misc veggies you might have lying around like some bell pepper or 
+Add 2 liters (8-10 cups) water to fill big pot
+Add fresh parsely, sage, thyme
+Bring to boil, cook on low for at least an hour
+
+## Turkey broth for gravy
+
+Use giblets and 2 onions, roast in pot with a bit of butter until brown.
+Add 2-3 celery stalks, 2-3 carrots
+deglaze with a bit of white wine
+Add liters (5 cups) water to fill big pot
+Add fresh parsely, sage, thyme
+Bring to boil, cook on low for at least an hour
