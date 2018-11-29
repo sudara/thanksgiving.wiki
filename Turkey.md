@@ -1,10 +1,12 @@
 ## Wet Brine
 
-I did this for many years. My only complaint is that the breast meat can end up a bit watery. But I'd prefer that to dry, so it's a good method vs. no method.
+I did this for many years, using all sorts of vehicles for it such as a baby bath, a cleaned trash can, etc.
+
+My only complaint is that the breast meat ends up watery. But I'd prefer that to dry, so it's a good method vs. no method.
 
 ## Dry Brine (salt rub)
 
-I'm trying to perfect the dry brine.
+Perfecting the dry brine is not difficult.
 
 24 hours ahead of time, salt liberally (good layer of salt) under the skin on entire breast and drumsticks. It kinda feels risky/sketchy to separate the skin from the whole bird, but as long as you don't make any sudden moves, it's fine.
 
