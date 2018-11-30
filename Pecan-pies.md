@@ -1,6 +1,6 @@
 Recipe is [here](http://www.epicurious.com/recipes/food/views/Pecan-and-Chocolate-Tart-with-Bourbon-Whipped-Creme-Fraiche-51123160).
 
-## 2x 9 inch pies
+## 2x 11 inch pies
 
 * 3 cups chopped pecans plus
 * 3-4 cups pecan halves
